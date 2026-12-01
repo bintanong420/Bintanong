@@ -2,3 +2,5 @@
 backend/algorithms/curriculum_runtime.pl text eol=lf
 # PDFs are binary even when their bytes look like text; never convert line endings.
 *.pdf binary
+# Defense copies stay byte-identical to their originals on main (owner, 1 Dec 2026).
+backend/algorithms/defense-copies/** -text

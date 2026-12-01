@@ -763,3 +763,10 @@ Each program still gets its own dated review record listing which standing rule 
   library-facilities procedure. Label the latter as library-specific (IMC/Zoom/Studio); do not present it as the
   general university room workflow or imply supersession. Originals, printed total discrepancy and other source
   limits remain. This selects existing reviewed content for research replies, not institutional approval.
+- 1 Dec 2026 (defense algorithm copies, owner: "Hmm, pwede na (as long its based on the main branch) We have to break
+  the agents.md for now" / "Copy all needed stuff talaga."): for the thesis defense, keep byte-identical copies of
+  the algorithm files (routing and answer prompts, retrieval, chunk neighbors, Prolog, orchestration, validation)
+  from `main` in `backend/algorithms/defense-copies/`. Temporary exception to the "one source, no copies" practice
+  and to the README rule "keep control flow beside the modules that own it"; replaces the pointer-file option the
+  owner was offered. The copies are never imported (hyphenated folder) and never edited; `sync_copies.py --check`
+  detects drift from `main`. Remove after the defense. Not a code, scope or release change.

@@ -1,0 +1,156 @@
+{
+  "source_ref": "main",
+  "source_commit": "f1fe3f2b604a282ac732e57eaed1175b17736126",
+  "files": [
+    {
+      "copy": "01-routing-prompt-engineering/prompt.py",
+      "original": "backend/bintanong_routing/prompt.py",
+      "sha256": "55c8689616c43e903c584fe2e4d65b6262a766930f0aba64d8597e59ed6c05a9"
+    },
+    {
+      "copy": "01-routing-prompt-engineering/router.py",
+      "original": "backend/bintanong_routing/router.py",
+      "sha256": "d6b700723bf01049dc763090a89e2a4163d1459c66c4efeeab11a4f1b67b8c10"
+    },
+    {
+      "copy": "01-routing-prompt-engineering/combined.py",
+      "original": "backend/bintanong_routing/combined.py",
+      "sha256": "b99ad24947ce41bb7d8e3658b276d336244cd4d5127bc541fbc67db6c1c96685"
+    },
+    {
+      "copy": "01-routing-prompt-engineering/topic_selection.py",
+      "original": "backend/bintanong_routing/topic_selection.py",
+      "sha256": "d137ba9cf979bef056b0c6b43136dbc281e2376ae294b4272c0e0d6db7f5dbe8"
+    },
+    {
+      "copy": "01-routing-prompt-engineering/validation.py",
+      "original": "backend/bintanong_routing/validation.py",
+      "sha256": "0c5765db0200bcfef4d755a31204c7a4dc431db30d0c10acff52652201f2eed6"
+    },
+    {
+      "copy": "01-routing-prompt-engineering/contracts.py",
+      "original": "backend/bintanong_routing/contracts.py",
+      "sha256": "435c58e9947006db88ac0067e18932cb35dda1e9def1b42c5194edcbd29e3f59"
+    },
+    {
+      "copy": "02-retrieval-rag/similarity.py",
+      "original": "backend/algorithms/similarity.py",
+      "sha256": "a3e099a3bea9fe6c930949ec2633fd2f312238578064c5e3e78dd947258df32b"
+    },
+    {
+      "copy": "02-retrieval-rag/nearest_neighbors.py",
+      "original": "backend/algorithms/nearest_neighbors.py",
+      "sha256": "945e9c83c1528c6a41a18db29e7d1037e7035a0ba601074486c218492333b4ef"
+    },
+    {
+      "copy": "02-retrieval-rag/query.py",
+      "original": "backend/bintanong_retrieval/query.py",
+      "sha256": "3931a2cc31b00ca2f14b6c05400f1d10770d93477fee6dacb2e7804be1e6bb66"
+    },
+    {
+      "copy": "02-retrieval-rag/engine.py",
+      "original": "backend/bintanong_retrieval/engine.py",
+      "sha256": "b94b174eaadf95597ce8b719f7d0c2b3682c53e6523a487d823b48fc68c5d9c9"
+    },
+    {
+      "copy": "02-retrieval-rag/evidence_policy.py",
+      "original": "backend/bintanong_retrieval/evidence_policy.py",
+      "sha256": "d8cdf5fc3792068bda25a84e257b6d0758a989674a8df6f6f2f45dbcd6d73013"
+    },
+    {
+      "copy": "02-retrieval-rag/context.py",
+      "original": "backend/bintanong_retrieval/context.py",
+      "sha256": "1d96b385a95cfa3271f0ef03b4fc7ea55a08480e4ba0e50cd3d99b0895eb27dc"
+    },
+    {
+      "copy": "02-retrieval-rag/20261024114711_phase11_supplementary_source_reviews.sql",
+      "original": "supabase/migrations/20261024114711_phase11_supplementary_source_reviews.sql",
+      "sha256": "c1069060193b385f4a15923f621fc44157fb310c4012859df97f3d48df53d3c6"
+    },
+    {
+      "copy": "03-chunk-neighbors/reviewed_policy_chunks.py",
+      "original": "backend/bintanong_tools/document_ingest/reviewed_policy_chunks.py",
+      "sha256": "add5c44d3ee54b2a32c059e3333b4636cbfe47f9e9dd5df6c164e9255834e77a"
+    },
+    {
+      "copy": "04-symbolic-prolog/authoring.py",
+      "original": "backend/bintanong_symbolic/authoring.py",
+      "sha256": "7231c51192dfa4fad2e92b289ffbebcce6ed1244807cd0dcf6c3ae50ecfab607"
+    },
+    {
+      "copy": "04-symbolic-prolog/compiler.py",
+      "original": "backend/bintanong_symbolic/compiler.py",
+      "sha256": "c326e411577bfd8ce24c8d280068458d2894a7d1d8027f98273614c3540db6cd"
+    },
+    {
+      "copy": "04-symbolic-prolog/bundle.py",
+      "original": "backend/bintanong_symbolic/bundle.py",
+      "sha256": "1d88181b5f8e1c92f8bd662585cb17475d9461f4d3a7e8ff7f5044e7eb821e06"
+    },
+    {
+      "copy": "04-symbolic-prolog/runtime.py",
+      "original": "backend/bintanong_symbolic/runtime.py",
+      "sha256": "ae13bdcdd2541295d51c6c9c47f07f4c02cfeed42b2383dcc61a9d8233572005"
+    },
+    {
+      "copy": "04-symbolic-prolog/_janus_worker.py",
+      "original": "backend/bintanong_symbolic/_janus_worker.py",
+      "sha256": "0094d9ff58281728d1eb16747475024f1d65652a424bc8773f309b226c51bb9a"
+    },
+    {
+      "copy": "04-symbolic-prolog/course_facts.py",
+      "original": "backend/bintanong_symbolic/course_facts.py",
+      "sha256": "f3a3f10c46feba1b42f2a84cb80db94c849ce5efb41787783cce37fd37acfb02"
+    },
+    {
+      "copy": "04-symbolic-prolog/curriculum_runtime.pl",
+      "original": "backend/algorithms/curriculum_runtime.pl",
+      "sha256": "cacca91f60d7e9bbe782cb18cdaa57bdcfcb53039a87dca95f12b337012cf255"
+    },
+    {
+      "copy": "05-orchestration/orchestrator.py",
+      "original": "backend/bintanong_orchestration/orchestrator.py",
+      "sha256": "5365243ab8ed1bf8c76c792fcd444b36db26fce1e36b160ab957407d838f8281"
+    },
+    {
+      "copy": "05-orchestration/integration.py",
+      "original": "backend/bintanong_orchestration/integration.py",
+      "sha256": "03a2555e46772eebd4135ca746cbefd230bfa24de84cca9260526a1f0741ae42"
+    },
+    {
+      "copy": "06-generation-prompt-validation/prompt.py",
+      "original": "backend/bintanong_generation/prompt.py",
+      "sha256": "bf64b7bbed53f98de3510c698ee5b7ee11fd5b3e96f0bb00ddd37a01df6af88f"
+    },
+    {
+      "copy": "06-generation-prompt-validation/understanding.py",
+      "original": "backend/bintanong_generation/understanding.py",
+      "sha256": "c28d14d6defc9717fcc5b854163ab4529ad35e1c9d4ab1e4b71e195315e80169"
+    },
+    {
+      "copy": "06-generation-prompt-validation/evidence.py",
+      "original": "backend/bintanong_generation/evidence.py",
+      "sha256": "0d60c612e69bc1c6fc7de3b1e1a671cee502ab8f83e6c0b1f08e41d3e480f6b3"
+    },
+    {
+      "copy": "06-generation-prompt-validation/generator.py",
+      "original": "backend/bintanong_generation/generator.py",
+      "sha256": "7863cd170d06790e324d05bc73e93adf64168e05eb92b55d0c98e6c634e645c5"
+    },
+    {
+      "copy": "06-generation-prompt-validation/part_answers.py",
+      "original": "backend/bintanong_generation/part_answers.py",
+      "sha256": "bd755986d0ea62388fe414f05c4306cb3f8855df1f4f57c1078a16d85234b621"
+    },
+    {
+      "copy": "06-generation-prompt-validation/fee_precedence.py",
+      "original": "backend/bintanong_generation/fee_precedence.py",
+      "sha256": "7f16e9853738d6528a2847694714aeefdef15854ae3a4cc6aa194e2761b50b28"
+    },
+    {
+      "copy": "06-generation-prompt-validation/validation.py",
+      "original": "backend/bintanong_generation/validation.py",
+      "sha256": "412ddb85f95fce63336a68e135f9acf1b8516011c809d3ac9f54773504c71453"
+    }
+  ]
+}

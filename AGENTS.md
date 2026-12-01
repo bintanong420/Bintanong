@@ -245,6 +245,10 @@ permission or authorization to execute institutional rules in Phase 06.
 - Keep task datasets, private inputs, generated conversions/Prolog/JSON, test temporaries and raw execution evidence untracked under `C:\Coding-projects\bintanong_workspace`, using ignored `audit-evidence` folders. This owner location instruction supersedes the earlier outside-all-Git-roots rule; do not stage private artifacts. The main checkout is `bintanong_workspace\Bintanong`; phase code lives in isolated worktrees under `worktrees\Bintanong` (active: `plans/INDEX.md`). Existing external model weights remain under `C:\Coding-projects\bintanong_workspace\MODELS` (`MODELS_DIR=C:/Coding-projects/bintanong_workspace/MODELS`; the old `C:/Coding-projects/MODELS` no longer exists); never duplicate or download model weights inside Git.
 - `plans/progress_plans/` is an ignored bulk scratch-copy area. Curate text documents into `plans/` before explicit staging; never stage the bulk tree or use broad staging to publish documentation.
 - Preserve owner changes and external workers. Use explicit staging, no attribution, system Python 3.13, pytest without cache and external basetemp. No installs/downloads or dependency/lock changes without an applicable owner instruction.
+- Defense exception, owner 1 December 2026: `backend/algorithms/defense-copies/` holds
+  byte-identical, never-imported copies of the algorithm files from `main` for the thesis
+  defense. Do not edit them; change the original, then run its `sync_copies.py` (`--check`
+  reports stale copies). Remove the folder after the defense. See the ledger entry.
 - Commit frequently in small, cohesive, verified units ("commit early and often"); avoid accumulating large uncommitted working-tree diffs across multi-step tasks.
 - Before creating, amending or rewording every commit, read and apply
   `.agents/skills/conventional-commits/SKILL.md`. Use clear Conventional Commits

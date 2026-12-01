@@ -50,6 +50,13 @@ SQL function and its RPC caller to establish what the application executes.
 Show Prolog separately for structured curriculum decisions. Use the exact commit
 in paper code-listing captions, and attribute pgvector and SWI-Prolog/Janus.
 
+## Defense copies
+
+For the thesis defense, [defense-copies/](defense-copies/README.md) collects read-only,
+byte-identical copies of the algorithm files from `main` (routing prompts, retrieval, chunk
+neighbors, Prolog, orchestration, answer prompts and validation) in presentation order, with
+line references. They never run; the originals remain the code that executes.
+
 ## Other algorithms and workflows
 
 Keep control flow beside the modules that own it. The detailed map links source

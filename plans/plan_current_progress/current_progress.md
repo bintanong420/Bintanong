@@ -8,6 +8,10 @@ Last full snapshot before condensation: `d2ad9fef` (recover with `git show`).
 Gathering checkout and owner USG notes remain separate. No numbered phase is active;
 Phase 12 research/software write-up is complete with disclosures; Phase 13 is cancelled.
 
+1 Dec 2026, branch `docs/defense-algorithm-copies` (from `main` `f1fe3f2b`): defense copies of
+the algorithm files in `backend/algorithms/defense-copies/` (owner exception, see ledger). Next:
+run `sync_copies.py --check` before the defense; delete the folder afterwards.
+
 ## Delivered repairs
 
 - [Benchmark repair checkpoint](../2026-11-06-owner-benchmark-repairs.md) records source/routing,
